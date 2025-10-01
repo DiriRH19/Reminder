@@ -1,0 +1,9 @@
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/reminder
+    username: root
+    password: 1096670931
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
